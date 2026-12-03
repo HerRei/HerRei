@@ -21,7 +21,7 @@ presets use my own small photo models, which run on Apple's Neural Engine.
 [Models](https://github.com/HerRei/localsr-models) ·
 [Models write-up](https://hermesreisner.com/work/localsr-models/)
 
-On a Mac: `brew install --cask herrei/tap/localsr`
+On a Mac: `brew install --cask localsr`
 
 ## All projects
 
